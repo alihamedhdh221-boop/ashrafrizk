@@ -1,0 +1,158 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Cairo', sans-serif;
+    background: #0b0c10;
+    color: white;
+}
+
+/* HEADER */
+header {
+    background: #111;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 6%;
+    border-bottom: 2px solid #c9a227;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+header h2 {
+    color: #c9a227;
+    font-size: 28px;
+}
+
+header h2 span {
+    color: white;
+}
+
+nav ul {
+    display: flex;
+    gap: 22px;
+    list-style: none;
+    flex-wrap: wrap;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    transition: .3s;
+}
+
+nav ul li a:hover {
+    color: #c9a227;
+}
+
+/* SERVICES */
+.services {
+    padding: 70px 6%;
+    text-align: center;
+}
+
+.services h1 {
+    color: #c9a227;
+    font-size: 42px;
+    font-weight: 900;
+}
+
+.line {
+    width: 100px;
+    height: 4px;
+    background: #c9a227;
+    margin: 15px auto 25px;
+}
+
+.services h2 {
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+.services > p {
+    color: #aaa;
+    margin-bottom: 45px;
+    line-height: 1.8;
+}
+
+/* CARDS */
+.services-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.service-card {
+    background: #151515;
+    padding: 35px 25px;
+    border: 1px solid #333;
+    border-top: 4px solid #c9a227;
+    border-radius: 15px;
+    transition: .4s;
+}
+
+.service-card:hover {
+    transform: translateY(-10px);
+    border-color: #c9a227;
+    box-shadow: 0 10px 30px rgba(201, 162, 39, .2);
+    background: #1c1c1c;
+}
+
+.service-card h3 {
+    color: #c9a227;
+    font-size: 22px;
+    margin-bottom: 20px;
+}
+
+.service-card p {
+    color: #bbb;
+    font-size: 15px;
+    line-height: 2;
+}
+
+/* FOOTER */
+footer {
+    background: #111;
+    color: #c9a227;
+    text-align: center;
+    padding: 25px;
+    margin-top: 40px;
+    border-top: 2px solid #c9a227;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav ul {
+        justify-content: center;
+    }
+
+    .services-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .services-container {
+        grid-template-columns: 1fr;
+    }
+
+    .services h1 {
+        font-size: 30px;
+    }
+
+    .services h2 {
+        font-size: 22px;
+    }
+}

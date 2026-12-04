@@ -1,0 +1,195 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap');
+
+/* ================= GENERAL ================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Cairo', sans-serif;
+    background: #0b0c10;
+    color: white;
+    min-height: 100vh;
+}
+
+/* ================= HEADER ================= */
+header {
+    background: #111;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 6%;
+    border-bottom: 2px solid #c9a227;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+header h2 {
+    color: #c9a227;
+    font-size: 28px;
+    font-weight: 900;
+    letter-spacing: 2px;
+}
+
+header h2 span {
+    color: white;
+}
+
+nav ul {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    list-style: none;
+    flex-wrap: wrap;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    transition: .3s;
+}
+
+nav ul li a:hover {
+    color: #c9a227;
+}
+
+/* ================= PROJECT ================= */
+.project {
+    text-align: center;
+    padding: 80px 6%;
+    min-height: 80vh;
+    background:
+        linear-gradient(
+            rgba(11, 12, 16, .95),
+            rgba(11, 12, 16, .98)
+        );
+}
+
+.project h1 {
+    color: #c9a227;
+    font-size: 42px;
+    font-weight: 900;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.line {
+    width: 100px;
+    height: 4px;
+    background: #c9a227;
+    margin: 0 auto 25px;
+    border-radius: 10px;
+}
+
+.project h2 {
+    color: white;
+    font-size: 28px;
+    margin-bottom: 15px;
+    font-weight: 800;
+}
+
+.project > p {
+    color: #aaa;
+    font-size: 16px;
+    margin-bottom: 50px;
+    line-height: 1.8;
+}
+
+/* ================= CARDS ================= */
+.cards {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: #151515;
+    width: 300px;
+    padding: 40px 25px;
+    border-radius: 15px;
+    border: 1px solid #333;
+    border-top: 4px solid #c9a227;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, .5);
+    transition: .4s;
+}
+
+.card:hover {
+    transform: translateY(-12px);
+    border-color: #c9a227;
+    box-shadow: 0 10px 35px rgba(201, 162, 39, .2);
+    background: #1c1c1c;
+}
+
+.card h3 {
+    color: #c9a227;
+    font-size: 21px;
+    font-weight: 800;
+    margin-bottom: 20px;
+}
+
+.card p {
+    color: #bbb;
+    font-size: 15px;
+    line-height: 2;
+}
+
+/* ================= FOOTER ================= */
+footer {
+    background: #111;
+    color: #c9a227;
+    text-align: center;
+    padding: 25px;
+    margin-top: 30px;
+    font-size: 15px;
+    border-top: 2px solid #c9a227;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 900px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav ul {
+        justify-content: center;
+    }
+}
+
+@media (max-width: 600px) {
+    header ul {
+        gap: 12px;
+    }
+
+    nav ul li a {
+        font-size: 12px;
+    }
+
+    .project {
+        padding: 50px 15px;
+    }
+
+    .project h1 {
+        font-size: 30px;
+    }
+
+    .project h2 {
+        font-size: 22px;
+    }
+
+    .cards {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .card {
+        width: 100%;
+        max-width: 350px;
+    }
+}

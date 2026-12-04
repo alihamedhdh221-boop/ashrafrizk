@@ -1,0 +1,395 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap');
+
+/* General */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Cairo', sans-serif;
+    background: #0b0c10;
+    color: white;
+    overflow-x: hidden;
+}
+
+/* Navbar */
+.navbar {
+    background: #111;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 5%;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 2px solid #c9a227;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo img {
+    width: 55px;
+    height: 55px;
+    object-fit: contain;
+}
+
+.logo h2 {
+    color: #c9a227;
+    font-size: 25px;
+    font-weight: 900;
+}
+
+/* Navigation */
+nav ul {
+    display: flex;
+    align-items: center;
+    list-style: none;
+    gap: 20px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+nav ul li a:hover,
+nav ul li a:focus {
+    color: #c9a227;
+}
+
+/* Hero Section */
+.about-hero {
+    height: 450px;
+    background: url("download.jpg") center/cover no-repeat;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        rgba(0, 0, 0, 0.80),
+        rgba(130, 0, 0, 0.75)
+    );
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    padding: 20px;
+}
+
+.hero-content h1 {
+    font-size: 55px;
+    color: #c9a227;
+    font-weight: 900;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+    text-shadow: 0 3px 15px #000;
+}
+
+.hero-content p {
+    font-size: 25px;
+    font-weight: 800;
+}
+
+.hero-content span {
+    display: block;
+    margin-top: 15px;
+    color: #eee;
+    font-size: 17px;
+}
+
+/* About Section */
+.about-section {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    padding: 80px 8%;
+}
+
+.about-image,
+.about-text {
+    flex: 1;
+}
+
+.about-image img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 15px;
+    border: 3px solid #c9a227;
+    transition: 0.4s;
+}
+
+.about-image img:hover {
+    transform: scale(1.03);
+    box-shadow: 0 10px 30px rgba(201, 162, 39, 0.2);
+}
+
+.about-text h2 {
+    color: #c9a227;
+    font-size: 38px;
+    font-weight: 900;
+}
+
+.about-text h3 {
+    color: #e32636;
+    margin: 15px 0;
+    font-size: 25px;
+}
+
+.about-text p {
+    color: #ccc;
+    line-height: 2.2;
+    margin-bottom: 15px;
+    font-size: 16px;
+}
+
+/* Button */
+.btn {
+    display: inline-block;
+    background: #c9a227;
+    color: #111;
+    padding: 12px 28px;
+    text-decoration: none;
+    border-radius: 7px;
+    font-weight: 800;
+    margin-top: 15px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #e32636;
+    color: white;
+    transform: translateY(-4px);
+}
+
+/* History */
+.history {
+    background: #151515;
+    padding: 75px 8%;
+    text-align: center;
+}
+
+.history h2,
+.values h2 {
+    color: #c9a227;
+    font-size: 35px;
+    font-weight: 900;
+}
+
+.section-description {
+    color: #aaa;
+    margin: 10px 0 40px;
+    font-size: 16px;
+}
+
+/* Timeline */
+.timeline {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.timeline-card {
+    background: #222;
+    padding: 30px 15px;
+    border-bottom: 4px solid #c9a227;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.timeline-card:hover {
+    transform: translateY(-10px);
+    background: #380d0d;
+    box-shadow: 0 10px 25px rgba(201, 162, 39, 0.15);
+}
+
+.timeline-card h3 {
+    color: #e32636;
+    font-size: 32px;
+    margin-bottom: 12px;
+    font-weight: 900;
+}
+
+.timeline-card p {
+    color: #ccc;
+    line-height: 1.9;
+    font-size: 14px;
+}
+
+/* Values */
+.values {
+    padding: 75px 8%;
+    text-align: center;
+}
+
+.values-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.value-card {
+    background: #171717;
+    padding: 35px 20px;
+    border-radius: 12px;
+    border: 1px solid #333;
+    transition: 0.3s;
+}
+
+.value-card:hover {
+    border-color: #c9a227;
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(201, 162, 39, 0.12);
+}
+
+.value-icon {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.value-card h3 {
+    color: #c9a227;
+    margin-bottom: 12px;
+    font-size: 22px;
+}
+
+.value-card p {
+    color: #bbb;
+    line-height: 1.9;
+}
+
+/* Footer */
+footer {
+    background: #080808;
+    text-align: center;
+    padding: 30px 15px;
+    border-top: 2px solid #c9a227;
+}
+
+footer h2 {
+    color: #c9a227;
+    margin-bottom: 10px;
+    font-size: 25px;
+}
+
+footer p {
+    color: #aaa;
+    margin: 7px;
+    font-size: 14px;
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+    .navbar {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    nav ul {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .about-section {
+        flex-direction: column;
+    }
+
+    .about-image,
+    .about-text {
+        width: 100%;
+    }
+
+    .timeline {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    .navbar {
+        padding: 15px 3%;
+    }
+
+    .logo img {
+        width: 45px;
+        height: 45px;
+    }
+
+    nav ul {
+        gap: 10px;
+    }
+
+    nav ul li a {
+        font-size: 12px;
+    }
+
+    .about-hero {
+        height: 350px;
+    }
+
+    .hero-content h1 {
+        font-size: 32px;
+    }
+
+    .hero-content p {
+        font-size: 19px;
+    }
+
+    .hero-content span {
+        font-size: 14px;
+    }
+
+    .about-section {
+        padding: 45px 5%;
+        gap: 30px;
+    }
+
+    .about-image img {
+        height: 250px;
+    }
+
+    .about-text h2 {
+        font-size: 28px;
+    }
+
+    .about-text h3 {
+        font-size: 21px;
+    }
+
+    .about-text p {
+        font-size: 14px;
+    }
+
+    .history,
+    .values {
+        padding: 50px 5%;
+    }
+
+    .history h2,
+    .values h2 {
+        font-size: 27px;
+    }
+
+    .timeline,
+    .values-container {
+        grid-template-columns: 1fr;
+    }
+}

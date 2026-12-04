@@ -1,0 +1,244 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap');
+
+/* GENERAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Cairo', sans-serif;
+    background: #0b0c10;
+    color: white;
+    min-height: 100vh;
+}
+
+/* NAVBAR */
+header {
+    background: #111;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 6%;
+    border-bottom: 2px solid #c9a227;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+header img {
+    width: 55px;
+    height: 55px;
+    object-fit: contain;
+}
+
+header ul {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    list-style: none;
+    flex-wrap: wrap;
+}
+
+header ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    transition: .3s;
+}
+
+header ul li a:hover {
+    color: #c9a227;
+}
+
+/* REGISTER PAGE */
+.register-page {
+    min-height: calc(100vh - 87px);
+    background:
+        linear-gradient(
+            rgba(0, 0, 0, .80),
+            rgba(0, 0, 0, .88)
+        ),
+        url("download.jpg") center/cover no-repeat;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 50px 20px;
+}
+
+/* REGISTER BOX */
+.register-box {
+    width: 100%;
+    max-width: 480px;
+    background: rgba(20, 20, 20, .96);
+    padding: 35px;
+    border-radius: 15px;
+    border: 1px solid #c9a227;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, .7);
+    text-align: center;
+    transition: .3s;
+}
+
+.register-box:hover {
+    box-shadow: 0 10px 45px rgba(201, 162, 39, .2);
+}
+
+/* TITLES */
+.register-box h1 {
+    color: #c9a227;
+    font-size: 32px;
+    font-weight: 900;
+    letter-spacing: 2px;
+}
+
+.register-box h2 {
+    color: white;
+    font-size: 26px;
+    margin-top: 8px;
+}
+
+.register-box p {
+    color: #aaa;
+    margin: 8px 0 25px;
+    font-size: 15px;
+}
+
+/* INPUT GROUP */
+.input-group {
+    text-align: right;
+    margin-bottom: 17px;
+}
+
+.input-group label {
+    display: block;
+    color: #c9a227;
+    margin-bottom: 7px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid #444;
+    border-radius: 7px;
+    background: #252525;
+    color: white;
+    font-family: 'Cairo', sans-serif;
+    font-size: 14px;
+    outline: none;
+    transition: .3s;
+}
+
+.input-group input:focus {
+    border-color: #c9a227;
+    box-shadow: 0 0 8px rgba(201, 162, 39, .3);
+}
+
+.input-group input::placeholder {
+    color: #888;
+}
+
+/* TERMS */
+.terms {
+    text-align: right;
+    margin: 20px 0;
+    color: #ccc;
+    font-size: 13px;
+}
+
+.terms label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.terms input {
+    accent-color: #c9a227;
+    cursor: pointer;
+}
+
+/* BUTTON */
+.register-box button {
+    width: 100%;
+    padding: 13px;
+    border: none;
+    border-radius: 7px;
+    background: #c9a227;
+    color: #111;
+    font-family: 'Cairo', sans-serif;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.register-box button:hover {
+    background: #e32636;
+    color: white;
+    transform: translateY(-3px);
+}
+
+/* LOGIN LINK */
+.login-link {
+    color: #aaa;
+    margin-top: 22px;
+    font-size: 14px;
+}
+
+.login-link a {
+    color: #c9a227;
+    text-decoration: none;
+    font-weight: bold;
+    transition: .3s;
+}
+
+.login-link a:hover {
+    color: #e32636;
+}
+
+/* FOOTER */
+.register-box .footer {
+    border-top: 1px solid #333;
+    margin-top: 25px;
+    padding-top: 18px;
+    color: #777;
+    font-size: 12px;
+    letter-spacing: 1px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    header ul {
+        justify-content: center;
+    }
+}
+
+@media (max-width: 600px) {
+    header ul {
+        gap: 12px;
+    }
+
+    header ul li a {
+        font-size: 12px;
+    }
+
+    .register-box {
+        padding: 25px 18px;
+    }
+
+    .register-box h1 {
+        font-size: 27px;
+    }
+
+    .register-box h2 {
+        font-size: 22px;
+    }
+}
